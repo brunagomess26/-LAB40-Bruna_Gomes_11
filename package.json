@@ -6,9 +6,16 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "dev": "node --watch src/server.js"
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "format:check": "node scripts/format-check.js",
+    "lint": "eslint src/features/feature11.js test/feature11.test.js scripts/smoke.js scripts/format-check.js",
+    "test:smoke": "node scripts/smoke.js"
   },
   "engines": {
     "node": ">=20"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1"
   }
 }
